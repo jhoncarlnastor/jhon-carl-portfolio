@@ -1,0 +1,10 @@
+{
+  "description": "Explore Jhon Carl Nastor’s web development portfolio, featuring live projects and services that help small businesses launch practical, polished digital tools.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,42 @@
+@theme {
+  --color-cream: #f8f4ee;
+  --color-ivory: #fffdf9;
+  --color-carbon: #1c1917;
+  --color-espresso: #574c44;
+  --color-terra: #c25e3b;
+  --color-terra-ink: #a64428;
+  --color-stone-line: #e5ddd3;
+  --color-sage: #587355;
+  --color-night: #1c1917;
+  --color-paper: #f8f4ee;
+  --font-sans: Inter, sans-serif;
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-editorial: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --color-cream: #1c1815;
+    --color-ivory: #27211d;
+    --color-carbon: #f6eee4;
+    --color-espresso: #d2c1b4;
+    --color-terra: #df8968;
+    --color-terra-ink: #f0a589;
+    --color-stone-line: #514239;
+    --color-sage: #a5bf98;
+  }
+
+  /* Keep product artwork true to the original project palette. */
+  .preview-light {
+    color-scheme: light;
+    --color-ivory: #fffdf9;
+    --color-carbon: #1c1917;
+    --color-espresso: #574c44;
+    --color-terra: #c25e3b;
+    --color-terra-ink: #a64428;
+    --color-sage: #587355;
+    color: var(--color-carbon);
+  }
+}
